@@ -16,7 +16,7 @@
     "author": "itsuki",
     "license": "ISC",
     "dependencies": {
-        "express": "^5.1.0",
+        "express": "^5.2.0",
         "ws": "^8.18.3"
     },
     "devDependencies": {
